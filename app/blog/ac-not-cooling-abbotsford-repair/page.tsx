@@ -63,7 +63,7 @@ const schemaData = {
           "acceptedAnswer": { "@type": "Answer", "text": "During heat waves, most Abbotsford HVAC companies have 1–3 day waits for non-emergency calls. Same-day service is often available, especially when booked early. Maintenance plan members receive priority scheduling." }
         },
         { "@type": "Question", "name": "Should I repair or replace my AC in Abbotsford?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The $5,000 rule is a useful guide: multiply the system's age by the repair cost. If the result exceeds $5,000, replacement deserves serious consideration. Systems over 12–15 years facing major repairs are usually better replaced, especially given BC CleanBC heat pump rebates." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The $5,000 rule is a useful guide: multiply the system's age by the repair cost. If the result exceeds $5,000, replacement deserves serious consideration. Systems over 12–15 years facing major repairs are usually better replaced. A heat pump can also provide cooling. Current rebates depend on whether you are replacing electric heat — see the December 2026 rebate page. Provincial CleanBC rebates are paused." }
         }
       ]
     }
@@ -929,7 +929,7 @@ export default function ACNotCoolingPage() {
                     <li>Compressor failure on an older unit</li>
                     <li>System uses R-22 refrigerant (discontinued — recharge is expensive)</li>
                     <li>Energy bills have been steadily climbing despite &ldquo;working&rdquo; AC</li>
-                    <li>New heat pump system qualifies for CleanBC rebates</li>
+                    <li>A heat pump can heat and cool. A utility rebate may apply if it replaces electric heat — <a href="/rebates">see the December 2026 rebate page</a>. Provincial CleanBC rebates are paused.</li>
                   </ul>
                 </div>
               </div>
@@ -955,7 +955,7 @@ export default function ACNotCoolingPage() {
                 </div>
                 <div className="faq-item">
                   <div className="faq-q">Should I repair or replace my AC?</div>
-                  <div className="faq-a">The $5,000 rule is a useful guide: multiply the {"system's"} age by the repair cost. If the result exceeds $5,000, replacement deserves serious consideration. A system over 12–15 years old facing a major repair is usually better replaced — particularly given the efficiency gains of modern systems and BC CleanBC rebates available for heat pump installations. We present both options honestly at the time of diagnosis.</div>
+                  <div className="faq-a">The $5,000 rule is a useful guide: multiply the {"system's"} age by the repair cost. If the result exceeds $5,000, replacement deserves serious consideration. A system over 12–15 years old facing a major repair is usually better replaced — particularly given the efficiency gains of modern systems. Heat pump rebates are not the old CleanBC amounts: provincial funding is paused, and a utility rebate still applies when you replace electric heat. <a href="/rebates">See the December 2026 rebate page</a>. We present both options honestly at the time of diagnosis.</div>
                 </div>
               </div>
 

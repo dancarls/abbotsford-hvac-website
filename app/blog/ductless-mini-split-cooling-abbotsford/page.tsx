@@ -67,7 +67,7 @@ const schemaData = {
         {
           '@type': 'Question',
           name: 'How much does a ductless mini-split cost to install in Abbotsford?',
-          acceptedAnswer: { '@type': 'Answer', text: 'A single-zone ductless mini-split system in Abbotsford typically ranges from $2,500 to $5,500 installed, depending on the brand, capacity, and installation complexity. Multi-zone systems covering 2–4 rooms run $5,000–$12,000+. BC and federal rebates through the CleanBC Better Homes program can offset $1,000–$6,000 of eligible heat pump installation costs.' }
+          acceptedAnswer: { '@type': 'Answer', text: 'A single-zone ductless mini-split system in Abbotsford typically ranges from $2,500 to $5,500 installed, depending on the brand, capacity, and installation complexity. Multi-zone systems covering 2–4 rooms run $5,000–$12,000+. Provincially funded CleanBC rebates are paused as of December 1, 2026. A utility rebate of up to $4,000 (whole-home) or $1,500 (partial) applies when the heat pump replaces electric heat, not gas. A federal National Heat Pump Rebate was announced and is not open yet.' }
         },
         {
           '@type': 'Question',
@@ -87,7 +87,7 @@ const schemaData = {
         {
           '@type': 'Question',
           name: 'Are there BC rebates for mini-split heat pump installation?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Yes — the CleanBC Better Homes program offers rebates for qualifying heat pump installations in BC, including ductless mini-splits. Federal programs through the Canada Greener Homes Grant may also apply. Rebate amounts and eligibility requirements change periodically; your installer can confirm current incentives at the time of your quote.' }
+          acceptedAnswer: { '@type': 'Answer', text: 'Sometimes. Provincially funded CleanBC Better Homes rebates are paused as of December 1, 2026, and the Canada Greener Homes Grant is closed. BC Hydro and FortisBC still offer up to $4,000 for a whole-home heat pump or $1,500 for a partial system when you replace electric heat, not gas. A federal National Heat Pump Rebate of $2,000, or up to $10,000 for income-eligible households, was announced and the portal is expected in early 2027. See the December 2026 rebate page.' }
         }
       ]
     }
@@ -835,7 +835,7 @@ export default function DuctlessMiniSplitPage() {
                   <div className="ms-cost-card__icon">❄️</div>
                   <div className="ms-cost-card__type">Single-Zone Mini-Split</div>
                   <div className="ms-cost-card__price">$2,500–$5,500</div>
-                  <div className="ms-cost-card__desc">Installed. Heats and cools. Quiet. Permanent. Adds home value. Eligible for CleanBC rebates.</div>
+                  <div className="ms-cost-card__desc">Installed. Heats and cools. Quiet. Permanent. Adds home value. A utility rebate may apply if it replaces electric heat.</div>
                   <div className="ms-cost-card__note">⭐ Most Popular for Single Rooms</div>
                 </div>
                 <div className="ms-cost-card">
@@ -849,8 +849,8 @@ export default function DuctlessMiniSplitPage() {
               <div className="ms-rebate">
                 <div className="ms-rebate__icon">💰</div>
                 <div>
-                  <div className="ms-rebate__title">BC &amp; Federal Rebates Can Significantly Offset Your Cost</div>
-                  <div className="ms-rebate__text">The CleanBC Better Homes program offers rebates on qualifying heat pump installations in BC, and federal programs through the Canada Greener Homes initiative may also apply. Rebates for eligible mini-split installations have ranged from $1,000 to $6,000+ depending on system type and efficiency rating. We confirm current applicable rebates at the time of your quote and handle paperwork where possible.</div>
+                  <div className="ms-rebate__title">Check the December 2026 rebate before you subtract it</div>
+                  <div className="ms-rebate__text">Provincially funded CleanBC rebates are paused, and the Canada Greener Homes Grant is closed. BC Hydro and FortisBC still offer up to $4,000 (whole-home) or $1,500 (partial) when a heat pump replaces electric heat, not gas. A federal National Heat Pump Rebate was announced and is not open yet. <a href="/rebates">See current rebate status</a>.</div>
                 </div>
               </div>
 
@@ -1051,7 +1051,7 @@ export default function DuctlessMiniSplitPage() {
               <div className="ms-faq">
                 <div className="ms-faq-item">
                   <div className="ms-faq-q">How much does a ductless mini-split cost to install in Abbotsford?</div>
-                  <div className="ms-faq-a">A single-zone system typically ranges from $2,500 to $5,500 fully installed, depending on brand, capacity, and installation complexity. Multi-zone systems covering 2–4 rooms run $5,000–$12,000+. BC CleanBC Better Homes rebates and federal programs can offset $1,000–$6,000 of eligible heat pump installation costs — we confirm current applicable amounts at the time of your quote.</div>
+                  <div className="ms-faq-a">A single-zone system typically ranges from $2,500 to $5,500 fully installed, depending on brand, capacity, and installation complexity. Multi-zone systems covering 2–4 rooms run $5,000–$12,000+. Provincially funded CleanBC rebates are paused. A utility rebate of up to $4,000 (whole-home) or $1,500 (partial) applies when the system replaces electric heat. The federal rebate is announced and not open yet. <a href="/rebates">Current rebate status</a>.</div>
                 </div>
                 <div className="ms-faq-item">
                   <div className="ms-faq-q">How long does installation take?</div>
@@ -1067,7 +1067,7 @@ export default function DuctlessMiniSplitPage() {
                 </div>
                 <div className="ms-faq-item">
                   <div className="ms-faq-q">Are there BC rebates available for mini-split installation?</div>
-                  <div className="ms-faq-a">Yes — the CleanBC Better Homes program offers rebates on qualifying heat pump installations in BC, and federal programs through the Canada Greener Homes initiative may also apply. Rebate amounts and eligibility requirements change periodically. We confirm exactly what&apos;s available for your specific system at the time of your quote and assist with paperwork where applicable.</div>
+                  <div className="ms-faq-a">Sometimes. CleanBC Better Homes provincial rebates are paused as of December 1, 2026, and the Canada Greener Homes Grant is closed. BC Hydro and FortisBC offer up to $4,000 for a whole-home system or $1,500 for a partial system when you replace electric heat, not gas. A federal rebate of $2,000, or up to $10,000 for income-eligible households, was announced and the portal is expected in early 2027. <a href="/rebates">Read the December 2026 rebate page</a> before you count on an amount.</div>
                 </div>
               </div>
 

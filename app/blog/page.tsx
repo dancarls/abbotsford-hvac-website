@@ -17,6 +17,18 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   const blogPosts = [
     {
+      id: 'rebates-2026',
+      title: 'Abbotsford Heat Pump Rebates (Updated December 2026)',
+      excerpt: 'Which programs are open, paused, closed, or coming in 2027. Electric heat vs gas heat, and what to save for the federal rebate.',
+      content: '',
+      author: 'AbbotsfordHVAC.ca',
+      date: '2026-12-05',
+      category: 'Rebates',
+      readTime: '8 min read',
+      image: '/images/heat-pump-vs-furnace-abbotsford-hero.png',
+      slug: 'bc-heat-pump-rebates-abbotsford'
+    },
+    {
       id: 'new-1',
       title: 'AC Maintenance in Abbotsford: What\'s Included in a Summer Tune-Up (and Why It Saves You Money)',
       excerpt: 'Discover what a proper AC tune-up includes, how it lowers your power bills, and why Abbotsford homeowners should book before the next heat wave.',
@@ -43,7 +55,7 @@ export default function BlogPage() {
     {
       id: 'new-3',
       title: 'Ductless Mini-Split Cooling in Abbotsford: Best Way to Cool Hot Rooms, Suites & Additions',
-      excerpt: 'One hot room. A basement suite with no ductwork. Learn when a mini-split beats extending ductwork, what installation costs, and how BC rebates can offset $1,000–$6,000.',
+      excerpt: 'One hot room. A basement suite with no ductwork. Learn when a mini-split beats extending ductwork, what installation costs, and which December 2026 rebates still apply.',
       content: '',
       author: 'AbbotsfordHVAC.ca',
       date: '2025-06-01',
@@ -67,7 +79,7 @@ export default function BlogPage() {
     {
       id: '5',
       title: 'Heat Pump vs Furnace: Which Is Right for Your Abbotsford Home?',
-      excerpt: 'Both systems heat your home. Only one also cools it, qualifies for up to $6,000 in BC rebates, and cuts your carbon footprint. Here\'s the honest comparison for Abbotsford\'s climate.',
+      excerpt: 'Both systems heat your home. Only one also cools it. Rebate rules changed in 2026 — here is the honest comparison for Abbotsford\'s climate.',
       content: '',
       author: 'AbbotsfordHVAC.ca',
       date: '2025-07-01',

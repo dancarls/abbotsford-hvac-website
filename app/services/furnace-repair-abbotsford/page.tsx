@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     q: 'Is it worth repairing a furnace that\'s over 15 years old?',
-    a: 'Rule of thumb: if the repair quote is over 50% of a new install AND the furnace is 15+ years old, replacement usually wins on 5-year cost. Also factor in efficiency — a 15-year-old 80% AFUE furnace costs meaningfully more to run than a modern 96% AFUE unit. And if you\'re replacing anyway, cost out a heat pump — BC rebates can cover $1,000–$6,000 of the install.',
+    a: 'Rule of thumb: if the repair quote is over 50% of a new install AND the furnace is 15+ years old, replacement usually wins on 5-year cost. Also factor in efficiency — a 15-year-old 80% AFUE furnace costs meaningfully more to run than a modern 96% AFUE unit. And if you\'re replacing anyway, cost out a heat pump. A utility rebate of up to $4,000 applies when you replace electric heat, not gas. Provincial CleanBC rebates are paused.',
   },
   {
     q: 'How much does a new furnace cost installed in Abbotsford?',
@@ -253,7 +253,7 @@ export default function FurnaceRepairAbbotsford() {
                 { title: 'System age', body: 'Furnace past 15 years is a replacement candidate; past 20 it almost always wins.' },
                 { title: 'The 50% rule', body: 'Repair quote over 50% of a new install cost, on a unit 15+ years old → replace.' },
                 { title: 'Efficiency drift', body: 'A 15-year-old 80% AFUE furnace costs 15–25% more to run than a modern 96% unit. Adds up fast on Fraser Valley winters.' },
-                { title: 'Consider heat pump', body: 'BC rebates cover $1,000–$6,000 on heat pumps. Gives you cooling too, and payback is often 5–8 years on utility savings.' },
+                { title: 'Consider heat pump', body: 'Gives you cooling too. A current utility rebate of up to $4,000 applies when you replace electric heat, not a gas furnace. See the December 2026 rebate page.' },
                 { title: 'Safety signals', body: 'Cracked heat exchanger, CO issues, or recurring safety trips = replace, don\'t patch. No repair is worth risking CO poisoning.' },
               ].map((item, i) => (
                 <div key={i} className="flex gap-3 bg-red-50 p-4 rounded-xl border border-red-100">

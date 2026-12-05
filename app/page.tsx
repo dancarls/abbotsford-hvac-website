@@ -30,7 +30,7 @@ export default function Home() {
       iconColor: 'text-emerald-600',
       bgColor: 'bg-emerald-50',
       title: 'Heat Pumps',
-      description: "One system for heating and cooling. Cold-climate heat pumps handle Abbotsford's winters, and BC + federal rebates stack to $1,000–$11,000+.",
+      description: "One system for heating and cooling. Cold-climate heat pumps handle Abbotsford's winters. Replacing electric heat can still qualify for up to $4,000; a federal rebate was announced for 2027.",
       link: '/services/heat-pump-abbotsford'
     },
     {
@@ -180,7 +180,7 @@ export default function Home() {
     },
     {
       q: 'Are heat pumps worth it in Abbotsford\'s climate?',
-      a: 'Yes — cold-climate heat pumps work efficiently well below Abbotsford\'s coldest winter temperatures, and they provide summer cooling in one system. Between BC Hydro CleanBC rebates and federal Greener Homes credits, homeowners can offset $1,000–$6,000+ of the install cost. Not every home is a fit (ductwork condition matters) — worth an on-site assessment.'
+      a: 'Yes — cold-climate heat pumps work efficiently well below Abbotsford\'s coldest winter temperatures, and they provide summer cooling in one system. As of December 5, 2026, a utility rebate of up to $4,000 applies when you replace electric heat, not gas. The federal National Heat Pump Rebate ($2,000, or up to $10,000 if income-eligible) was announced and is not open yet. Not every home is a fit (ductwork condition matters) — worth an on-site assessment.'
     },
     {
       q: 'How often should I service my furnace in the Fraser Valley?',
@@ -188,7 +188,7 @@ export default function Home() {
     },
     {
       q: 'What rebates are available for heat pumps in BC right now?',
-      a: 'BC Hydro CleanBC Better Homes program offers rebates for qualifying heat pump installations, and FortisBC has fuel-switching rebates for gas-to-electric conversions. Federal Canada Greener Homes credits stack on top. Rebate amounts change yearly — a local installer will know the current numbers and eligibility rules.'
+      a: 'Provincially funded CleanBC Better Homes rebates and the Energy Savings Program are paused as of December 1, 2026. BC Hydro and FortisBC still offer up to $4,000 (whole-home) or $1,500 (partial) when you replace electric heat, not gas. There is no current FortisBC gas-to-electric bonus. The Canada Greener Homes Grant and Loan are closed. A federal National Heat Pump Rebate was announced October 8, 2026 and the portal is expected in early 2027. See the December 2026 rebate page for official links.'
     },
     {
       q: 'When should I repair vs. replace my furnace?',
@@ -370,8 +370,11 @@ export default function Home() {
             <Link href="/services/plumbing" className="inline-flex items-center px-4 py-2 bg-gray-50 hover:bg-sky-50 border border-gray-200 hover:border-sky-200 rounded-full text-sm font-medium text-gray-700 hover:text-sky-700 transition-all">
               Water heater Abbotsford
             </Link>
+            <Link href="/rebates" className="inline-flex items-center px-4 py-2 bg-gray-50 hover:bg-emerald-50 border border-gray-200 hover:border-emerald-200 rounded-full text-sm font-medium text-gray-700 hover:text-emerald-700 transition-all">
+              Heat pump rebates (Dec 2026)
+            </Link>
             <Link href="/blog/bc-heat-pump-rebates-abbotsford" className="inline-flex items-center px-4 py-2 bg-gray-50 hover:bg-emerald-50 border border-gray-200 hover:border-emerald-200 rounded-full text-sm font-medium text-gray-700 hover:text-emerald-700 transition-all">
-              BC heat pump rebates
+              Rebate guide
             </Link>
             <Link href="/services/maintenance" className="inline-flex items-center px-4 py-2 bg-gray-50 hover:bg-blue-50 border border-gray-200 hover:border-blue-200 rounded-full text-sm font-medium text-gray-700 hover:text-blue-700 transition-all">
               HVAC maintenance Abbotsford
@@ -467,7 +470,7 @@ export default function Home() {
                 { title: 'The 50% rule', body: 'If a repair quote is more than 50% of a new install and the unit is old, replacement usually wins on 5-year cost.' },
                 { title: 'Efficiency drift', body: 'Older equipment can cost 20–30% more to run than modern high-efficiency units — that money adds up fast.' },
                 { title: 'Comfort issues', body: 'Uneven heating, humidity problems, or short cycling often mean sizing or ductwork issues that a repair won\'t solve.' },
-                { title: 'BC rebate window', body: 'Heat pump rebates from BC Hydro and FortisBC can shift the math significantly on replacement. Worth checking current amounts before deciding.' }
+                { title: 'Current rebate status', body: 'Replacing electric heat can still qualify for up to $4,000 from BC Hydro or FortisBC. Provincial CleanBC rebates are paused. Check the December 2026 rebate page before you subtract anything from a quote.' }
               ].map((item, i) => (
                 <div key={i} className="flex gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100">
                   <div className="flex-shrink-0 w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-sm">{i + 1}</div>
@@ -637,7 +640,7 @@ export default function Home() {
               },
               {
                 title: 'Ductless Mini-Splits in Abbotsford: Hot Rooms, Suites & Additions',
-                excerpt: 'When a mini-split beats extending ductwork, real install costs, and how BC rebates offset $1,000–$6,000.',
+                excerpt: 'When a mini-split beats extending ductwork, real install costs, and which heat pump rebates are still open in December 2026.',
                 image: '/images/ductless-mini-split-abbotsford-hero.png',
                 slug: 'ductless-mini-split-cooling-abbotsford',
                 category: 'Mini-Splits'

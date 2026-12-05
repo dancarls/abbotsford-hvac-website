@@ -428,7 +428,7 @@ export default function IAQArticlePage() {
           <div className="hero__stats">
             <div className="stat-pill"><span>🌸</span> High Pollen Season: March–October</div>
             <div className="stat-pill"><span>🏠</span> Indoor air is 2–5× more polluted than outdoor</div>
-            <div className="stat-pill"><span>✅</span> BC CleanBC rebates available</div>
+            <div className="stat-pill"><span>✅</span> Filter and ventilation upgrades, priced without a paused rebate</div>
           </div>
         </div>
       </section>
@@ -649,7 +649,7 @@ export default function IAQArticlePage() {
           <h2>BC Rebates for IAQ Upgrades</h2>
 
           <p>
-            Several IAQ improvements qualify for BC CleanBC incentives, particularly when tied to heat pump or ERV installations. The CleanBC Better Homes program offers rebates on ERV/HRV systems and qualifying heat pumps that include enhanced filtration. Your HVAC contractor can confirm current rebate eligibility and help with paperwork.
+            Provincially funded CleanBC Better Homes rebates, including offers that used to be quoted for heat pumps and ventilation equipment, are paused as of December 1, 2026. Do not subtract a CleanBC amount from an air-quality quote. Heat pump rebate status — what is open, paused, or coming in 2027 — is on the <a href="/rebates">December 2026 rebate page</a>.
           </p>
 
           <h2>FAQ: Indoor Air Quality in Abbotsford</h2>

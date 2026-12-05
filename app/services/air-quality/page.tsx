@@ -141,7 +141,7 @@ export default function AirQualityServices() {
     },
     {
       question: 'What energy efficiency ratings should I consider?',
-      answer: 'Higher AFUE ratings for heating (above 90%) are recommended. High-efficiency systems qualify for utility rebates and significantly reduce energy costs.'
+      answer: 'Higher AFUE ratings for heating (above 90%) are recommended because a higher-efficiency furnace uses less gas for the same heat. Do not assume a furnace efficiency rating comes with a heat pump rebate. Current heat pump rebates depend on fuel type and are summarized on the December 2026 rebate page.'
     },
     {
       question: 'What brands of heating equipment do you recommend?',

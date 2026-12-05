@@ -245,7 +245,7 @@ export default function ACRepairAbbotsford() {
                 { title: 'Age of unit', body: 'AC past 12 years is a replacement candidate; past 15 it usually wins over any major repair.' },
                 { title: 'Refrigerant type', body: 'Pre-2010 systems often use R-22 (phased out). Repair costs stay high; replacement pays back faster.' },
                 { title: 'The 50% rule', body: 'Repair quote over 50% of a new install cost, on a unit 10+ years old → replace.' },
-                { title: 'Consider heat pump instead', body: 'Adding cooling? A cold-climate heat pump gives you AC + winter heating in one system. BC rebates cover $1,000–$6,000.' },
+                { title: 'Consider heat pump instead', body: 'Adding cooling? A cold-climate heat pump gives you AC and winter heating in one system. A utility rebate of up to $4,000 applies when you replace electric heat. See the December 2026 rebate page.' },
                 { title: 'Warranty coverage', body: 'If parts are still under warranty, repair may win even on older units. Check before deciding.' },
               ].map((item, i) => (
                 <div key={i} className="flex gap-3 bg-blue-50 p-4 rounded-xl border border-blue-100">
