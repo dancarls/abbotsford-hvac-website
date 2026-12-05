@@ -198,7 +198,7 @@ export default async function ServiceAreaPage({ params }: PageProps) {
                                     <div>
                                         <h4 className="text-xl font-bold text-blue-900 mb-3 underline decoration-blue-200 underline-offset-4">Local HVAC Info for {areaData.name}</h4>
                                         <p className="text-blue-800/80">
-                                            Straight information about heating, cooling, and plumbing decisions Abbotsford homeowners face — real cost ranges, BC rebate context, and no marketing fluff.
+                                            Straight information about heating, cooling, and plumbing decisions Abbotsford homeowners face — real cost ranges, current rebate status, and no marketing fluff.
                                         </p>
                                     </div>
                                     <div>
@@ -364,6 +364,18 @@ export default async function ServiceAreaPage({ params }: PageProps) {
                             View All Service Areas →
                         </Link>
                     </div>
+                </div>
+            </section>
+
+            <section className="py-12 bg-emerald-50 border-y border-emerald-100">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-3">Heat pump rebates for {areaData.name} (December 2026)</h2>
+                    <p className="text-gray-700 leading-relaxed mb-4">
+                        Provincially funded CleanBC Better Homes rebates and the Energy Savings Program are paused as of December 1, 2026. BC Hydro and FortisBC still offer up to $4,000 for a whole-home heat pump or $1,500 for a partial system when you replace electric heat — not gas. A federal National Heat Pump Rebate of $2,000, or up to $10,000 for income-eligible households, was announced and is not open yet. The Canada Greener Homes Grant and Loan are closed.
+                    </p>
+                    <Link href="/rebates" className="inline-flex items-center gap-2 text-emerald-700 font-semibold hover:text-emerald-800">
+                        Abbotsford heat pump rebates, updated December 2026 <i className="ri-arrow-right-line" aria-hidden="true"></i>
+                    </Link>
                 </div>
             </section>
 

@@ -62,7 +62,7 @@ const CARDS: Array<{
     href: '/services/heat-pump-abbotsford',
     title: 'Heat Pump Install in Abbotsford',
     anchor: 'Heat pump install in Abbotsford',
-    body: 'Cold-climate heat pump installs with BC + federal rebates stacking to $1,000–$11,000+. Honest sizing, real 10-year cost math.',
+    body: 'Cold-climate heat pump installs. Utility rebates still apply when replacing electric heat; the federal rebate is announced for 2027. Honest sizing, real cost ranges.',
     icon: 'ri-leaf-line',
     accentBg: 'bg-emerald-50',
     accentText: 'text-emerald-700',

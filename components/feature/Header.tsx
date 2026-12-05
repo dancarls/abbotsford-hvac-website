@@ -110,6 +110,9 @@ export default function Header() {
             <Link href="/blog" className="text-gray-700 hover:text-blue-600 font-semibold text-sm transition-colors">
               Blog
             </Link>
+            <Link href="/rebates" className="text-gray-700 hover:text-blue-600 font-semibold text-sm transition-colors">
+              Rebates
+            </Link>
             <Link href="/contact" className="text-gray-700 hover:text-blue-600 font-semibold text-sm transition-colors">
               Contact
             </Link>
@@ -163,6 +166,7 @@ export default function Header() {
               ))}
               <Link href="/about" onClick={() => setIsMenuOpen(false)} className="text-gray-700 hover:text-blue-600 font-medium">About</Link>
               <Link href="/blog" onClick={() => setIsMenuOpen(false)} className="text-gray-700 hover:text-blue-600 font-medium">Blog</Link>
+              <Link href="/rebates" onClick={() => setIsMenuOpen(false)} className="text-gray-700 hover:text-blue-600 font-medium">Rebates</Link>
               <Link href="/contact" onClick={() => setIsMenuOpen(false)} className="text-gray-700 hover:text-blue-600 font-medium">Contact</Link>
               <div className="pt-3 border-t">
                 <a

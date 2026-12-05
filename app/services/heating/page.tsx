@@ -32,11 +32,11 @@ const faqs = [
   },
   {
     q: 'Should I repair or replace my furnace?',
-    a: 'General rule: if the furnace is over 15 years old AND the repair quote is more than 50% of a replacement, replacement usually wins on 5-year cost. Also worth costing out a heat pump upgrade at the same time — BC rebates can shift the math significantly.'
+    a: 'General rule: if the furnace is over 15 years old AND the repair quote is more than 50% of a replacement, replacement usually wins on 5-year cost. Also worth costing out a heat pump upgrade at the same time. Check the December 2026 rebate page — provincial CleanBC rebates are paused, and a utility rebate still applies when you replace electric heat.'
   },
   {
     q: 'Is a heat pump a good option in Abbotsford\'s climate?',
-    a: 'Yes for most homes. Cold-climate heat pumps work efficiently well below Abbotsford\'s coldest winter temperatures and provide summer cooling in one system. Between BC Hydro CleanBC rebates and Canada Greener Homes credits, $1,000–$6,000+ of the install cost can typically be offset. Ductwork condition matters — worth an on-site assessment.'
+    a: 'Yes for most homes. Cold-climate heat pumps work efficiently well below Abbotsford\'s coldest winter temperatures and provide summer cooling in one system. As of December 5, 2026, a utility rebate of up to $4,000 applies when you replace electric heat, not gas. Provincially funded CleanBC rebates are paused, and the Canada Greener Homes Grant is closed. A federal rebate was announced for early 2027 and is not open yet. Ductwork condition matters — worth an on-site assessment.'
   },
   {
     q: 'How long does a furnace typically last?',
@@ -97,7 +97,7 @@ export default function HeatingServices() {
   const services = [
     { icon: 'ri-fire-line', title: 'Furnace Repair', body: 'Same-day diagnosis for most breakdowns. Common parts (ignitors, flame sensors, blower motors, thermostats) stocked for one-visit repairs when possible.' },
     { icon: 'ri-hammer-line', title: 'Furnace Replacement', body: 'High-efficiency gas furnace installs with permits and inspection handled. Free replacement quotes with 2–3 tier options to compare.' },
-    { icon: 'ri-leaf-line', title: 'Heat Pump Installation', body: 'Cold-climate heat pumps that work in Fraser Valley winters. Rebate paperwork help so you don\'t leave BC Hydro / Greener Homes money on the table.' },
+    { icon: 'ri-leaf-line', title: 'Heat Pump Installation', body: 'Cold-climate heat pumps that work in Fraser Valley winters. We check which rebates still apply — the Greener Homes Grant is closed, and CleanBC provincial rebates are paused.' },
     { icon: 'ri-water-percent-line', title: 'Boiler Service', body: 'Hydronic and combi-boiler service and replacement. Common in older Abbotsford homes with radiant floor or radiator heat.' },
     { icon: 'ri-tools-line', title: 'Annual Maintenance', body: 'Pre-winter tune-up: combustion analysis, cleaning, safety checks, filter change. Best-value HVAC decision most homeowners make each year.' },
     { icon: 'ri-alarm-warning-line', title: '24/7 No-Heat Emergency', body: 'Cold snap and no heat? Priority dispatch, honest triage — no upsell during an emergency.' }
@@ -189,7 +189,7 @@ export default function HeatingServices() {
               { label: 'Common furnace repair (ignitor, flame sensor, capacitor)', range: '$250 – $600', note: 'Diagnosis + part + labour, most single-visit repairs' },
               { label: 'Blower motor or control board replacement', range: '$600 – $1,400', note: 'Bigger parts, still often repairable if unit is under 12 years old' },
               { label: 'New furnace installed (high-efficiency gas)', range: '$3,500 – $8,500', note: 'Depends on AFUE, size, brand, duct tie-in complexity' },
-              { label: 'Heat pump installed (air-source, cold-climate)', range: '$8,000 – $18,000', note: 'Before BC + federal rebates, which can offset $1,000–$6,000+' },
+              { label: 'Heat pump installed (air-source, cold-climate)', range: '$8,000 – $18,000', note: 'Before rebates. Up to $4,000 if you replace electric heat. See the December 2026 rebate page.' },
               { label: 'Boiler service / replacement', range: '$400 – $12,000', note: 'Wide range — small service to full high-efficiency boiler swap' }
             ].map((c, i) => (
               <div key={i} className="bg-gray-50 rounded-2xl p-6 border border-gray-100">
@@ -212,16 +212,16 @@ export default function HeatingServices() {
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Heat Pump vs. New Furnace — Which Makes Sense?</h2>
               <p className="text-gray-700 mb-6 leading-relaxed">
-                When it&apos;s time to replace, Abbotsford homeowners now have a real choice — not just a like-for-like furnace swap. Modern cold-climate heat pumps handle Fraser Valley winters, provide summer AC, and stack with BC and federal rebates.
+                When it&apos;s time to replace, Abbotsford homeowners now have a real choice — not just a like-for-like furnace swap. Modern cold-climate heat pumps handle Fraser Valley winters and provide summer AC. Rebate status is on the December 2026 page — do not assume an old stack still applies.
               </p>
-              <Link href="/blog/bc-heat-pump-rebates-abbotsford" className="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 transition-colors shadow-md">
-                Read the BC Heat Pump Rebate guide <i className="ri-arrow-right-line"></i>
+              <Link href="/rebates" className="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 transition-colors shadow-md">
+                Current heat pump rebates <i className="ri-arrow-right-line"></i>
               </Link>
             </div>
             <div className="space-y-3">
               {[
                 { title: 'One system for heat + AC', body: 'A heat pump provides both — no separate AC install later.' },
-                { title: 'BC rebates shift the math', body: 'CleanBC + Greener Homes can offset $1,000–$6,000+ on qualifying installs.' },
+                { title: 'Current rebates', body: 'Up to $4,000 from BC Hydro or FortisBC when you replace electric heat. The federal rebate is announced for 2027 and is not open yet.' },
                 { title: 'Lower operating cost', body: 'Electric heat pump is often cheaper to run than gas at BC rates.' },
                 { title: 'Ductwork condition matters', body: 'Not every home is a fit — old undersized ducts can be a limiter.' },
                 { title: 'Backup heat is standard', body: 'Cold-climate heat pumps typically pair with an electric or gas backup for the coldest days.' }

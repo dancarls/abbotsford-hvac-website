@@ -5,7 +5,7 @@ import Footer from '../../../components/feature/Footer';
 export const metadata: Metadata = {
   title: 'Heat Pump vs Furnace: Which Is Right for Your Abbotsford Home?',
   description: 'Comparing heat pumps vs gas furnaces for Abbotsford\'s climate. Efficiency, cost to operate, BC rebates, and which system makes sense for your home — explained by local HVAC experts.',
-  keywords: 'heat pump vs furnace Abbotsford, heat pump Abbotsford BC, gas furnace vs heat pump Fraser Valley, heat pump rebates BC, dual fuel heat pump Abbotsford, best heating system Abbotsford, CleanBC heat pump rebate',
+  keywords: 'heat pump vs furnace Abbotsford, heat pump Abbotsford BC, gas furnace vs heat pump Fraser Valley, heat pump rebates BC, dual fuel heat pump Abbotsford, best heating system Abbotsford, National Heat Pump Rebate',
   authors: [{ name: 'AbbotsfordHVAC.ca' }],
   robots: 'index, follow',
   alternates: {
@@ -31,7 +31,7 @@ const schemaData = {
       'description': 'Comparing heat pumps and gas furnaces for Abbotsford\'s climate — efficiency, cost, rebates, and the right call for your situation.',
       'image': 'https://www.abbotsfordhvac.ca/images/heat-pump-vs-furnace-abbotsford-hero.png',
       'datePublished': '2025-07-01',
-      'dateModified': '2025-07-01',
+      'dateModified': '2026-12-05',
       'author': { '@type': 'Organization', 'name': 'AbbotsfordHVAC.ca' },
       'publisher': {
         '@type': 'Organization',
@@ -39,7 +39,7 @@ const schemaData = {
         'logo': { '@type': 'ImageObject', 'url': 'https://www.abbotsfordhvac.ca/images/logo.png' }
       },
       'mainEntityOfPage': 'https://www.abbotsfordhvac.ca/blog/heat-pump-vs-furnace-abbotsford/',
-      'keywords': ['heat pump Abbotsford', 'gas furnace Abbotsford', 'heat pump rebates BC', 'dual fuel heat pump', 'CleanBC rebate'],
+      'keywords': ['heat pump Abbotsford', 'gas furnace Abbotsford', 'heat pump rebates BC', 'dual fuel heat pump', 'National Heat Pump Rebate'],
       'articleSection': 'Heating',
       'wordCount': '2200'
     },
@@ -67,7 +67,7 @@ const schemaData = {
         {
           '@type': 'Question',
           'name': 'How much is the BC heat pump rebate?',
-          'acceptedAnswer': { '@type': 'Answer', 'text': 'The BC CleanBC Better Homes program offers up to $6,000 in rebates for qualifying cold-climate heat pump installations. Additional federal Greener Homes Grant funding may also be available depending on your eligibility. Combined, BC homeowners can receive $6,000–$10,000+ in rebates for a heat pump installation — significantly reducing the upfront cost difference vs. a gas furnace.' }
+          'acceptedAnswer': { '@type': 'Answer', 'text': 'As of December 5, 2026, provincially funded CleanBC Better Homes rebates are paused. BC Hydro and FortisBC offer up to $4,000 for a whole-home heat pump or $1,500 for a partial system when you replace electric heat, not gas. The Canada Greener Homes Grant is closed. A federal National Heat Pump Rebate of $2,000, or up to $10,000 for income-eligible households, was announced and the portal is expected in early 2027. Details may change. Check Canada.ca or the December 2026 rebate page.' }
         },
         {
           '@type': 'Question',
@@ -396,18 +396,18 @@ export default function HeatPumpVsFurnaceArticlePage() {
           <div className="hp-hero__label">🔥 Heating Decision Guide — Abbotsford BC</div>
           <h1>Heat Pump vs Furnace: Which Is Right for Your <em style={{ fontStyle: 'normal', color: '#BAE6FD' }}>Abbotsford Home?</em></h1>
           <p className="hp-hero__sub">
-            Both systems heat your home. Only one also cools it, qualifies for up to $6,000 in BC rebates, and cuts your carbon footprint. Here&apos;s the honest comparison.
+            Both systems heat your home. Only one also cools it. Rebate amounts changed in 2026 — here is the honest comparison, with a link to what is actually open.
           </p>
           <div className="hero__meta">
             <span>By AbbotsfordHVAC.ca</span>
             <span>·</span>
-            <span>July 2025</span>
+            <span>Updated December 5, 2026</span>
             <span>·</span>
             <span>9 min read</span>
           </div>
           <div className="hero__stats">
             <div className="stat-pill"><span>⚡</span> Heat pumps: 200–400% efficiency</div>
-            <div className="stat-pill"><span>💰</span> Up to $6,000 BC CleanBC rebate</div>
+            <div className="stat-pill"><span>💰</span> Up to $4,000 if you replace electric heat</div>
             <div className="stat-pill"><span>❄️</span> Cold-climate models rated to -25°C</div>
           </div>
         </div>
@@ -433,7 +433,7 @@ export default function HeatPumpVsFurnaceArticlePage() {
           </p>
 
           <p>
-            Fraser Valley winters are milder than much of Canada, which works in the heat pump&apos;s favour. Abbotsford rarely sees sustained temperatures below -10°C, and modern cold-climate heat pumps maintain high efficiency well below -20°C. Meanwhile, BC Hydro&apos;s electricity rates remain among the lowest in North America, and the CleanBC rebate program has dramatically reduced the upfront cost gap between systems.
+            Fraser Valley winters are milder than much of Canada, which works in the heat pump&apos;s favour. Abbotsford rarely sees sustained temperatures below -10°C, and modern cold-climate heat pumps maintain high efficiency well below -20°C. BC Hydro&apos;s electricity rates remain among the lowest in North America. Provincially funded CleanBC rebates are paused as of December 1, 2026, so do not assume an old rebate closes the upfront gap. The current utility rebate applies when you replace electric heat.
           </p>
 
           <p>
@@ -498,9 +498,9 @@ export default function HeatPumpVsFurnaceArticlePage() {
                 <td className="win">Excellent ✓</td>
               </tr>
               <tr>
-                <td>BC CleanBC Rebate</td>
-                <td className="win">Up to $6,000 ✓</td>
-                <td className="lose">Not eligible</td>
+                <td>Current utility rebate (Dec 2026)</td>
+                <td className="win">Up to $4,000 if replacing electric heat</td>
+                <td className="lose">Not a furnace rebate</td>
               </tr>
               <tr>
                 <td>Annual Operating Cost*</td>
@@ -571,7 +571,7 @@ export default function HeatPumpVsFurnaceArticlePage() {
               </div>
               <div className="scenario-card__rec scenario-card__rec--hp">→ Heat Pump</div>
               <div className="scenario-card__desc">
-                You&apos;re buying both heating and cooling with one system. The rebate makes the cost competitive, and you eliminate future AC replacement costs.
+                You&apos;re buying both heating and cooling with one system. Check the December 2026 rebate page before you treat a rebate as money off, and you eliminate a future AC replacement.
               </div>
             </div>
             <div className="scenario-card">
@@ -626,31 +626,38 @@ export default function HeatPumpVsFurnaceArticlePage() {
             </div>
           </div>
 
-          <h2>BC Heat Pump Rebates: The Numbers in 2025</h2>
+          <h2>BC Heat Pump Rebates: The Numbers in December 2026</h2>
 
           <div className="rebate-banner">
             <div className="rebate-banner__icon">💰</div>
             <div className="rebate-banner__content">
-              <div className="rebate-banner__title">BC CleanBC + Federal Greener Homes</div>
-              <div className="rebate-banner__amount">Up to $10,000+</div>
+              <div className="rebate-banner__title">Utility rebate when you replace electric heat</div>
+              <div className="rebate-banner__amount">Up to $4,000</div>
               <p className="rebate-banner__text">
-                CleanBC Better Homes offers up to $6,000 for qualifying cold-climate heat pumps. Stack federal Greener Homes incentives and you can significantly offset the upfront cost difference vs. a gas furnace. Your contractor handles the paperwork.
+                BC Hydro and FortisBC offer up to $4,000 for a whole-home heat pump or $1,500 for a partial system, and only when the heat pump replaces electric heat — not gas. Provincially funded CleanBC rebates are paused. The Canada Greener Homes Grant and Loan are closed. A federal National Heat Pump Rebate of $2,000, or up to $10,000 for income-eligible households, was announced and is not open yet.
               </p>
             </div>
           </div>
 
           <p>
-            The rebate program has specific requirements — the heat pump must meet minimum cold-climate HSPF ratings, and installation must be completed by a licensed HVAC contractor. Eligibility can also depend on your current heating fuel and home energy audit status. Contact us and we&apos;ll confirm your eligibility before you commit to anything.
+            Eligibility depends on your current fuel. There is no current FortisBC gas-to-electric bonus, and the National Heat Pump Rebate does not require an energy audit — the homeowner applies when the portal opens, expected in early 2027. Details may change. Check Canada.ca, and read our{' '}
+            <a href="/rebates">December 2026 rebate page</a>{' '}
+            before you subtract a rebate from a quote.
           </p>
 
           <div className="tip-box">
-            <div className="tip-box__label">💡 Abbotsford Tip</div>
+            <div className="tip-box__label">Abbotsford tip</div>
             <p>
-              BC Hydro&apos;s PowerSmart program also offers financing options for heat pump installations — allowing eligible homeowners to spread the cost over several years with interest rates below typical financing. Ask your contractor about stacking this with CleanBC rebates.
+              If you install on or after November 1, 2026 and hope to use the federal rebate later, keep the invoice, the AHRI certificate, and the model and serial numbers. Some postal codes may still get a BC Hydro community top-up — check eligibility with BC Hydro. The extra $1,000 community bonus ended October 31, 2026.
             </p>
           </div>
 
           <h2>FAQ: Heat Pumps in Abbotsford</h2>
+
+          <h3>How much is the BC heat pump rebate?</h3>
+          <p>
+            As of December 5, 2026, provincially funded CleanBC Better Homes rebates are paused. BC Hydro and FortisBC offer up to $4,000 for a whole-home heat pump or $1,500 for a partial system when you replace electric heat, not gas. The Canada Greener Homes Grant is closed. A federal National Heat Pump Rebate of $2,000, or up to $10,000 for income-eligible households, was announced and the portal is expected in early 2027. Details may change. Check Canada.ca or the <a href="/rebates">December 2026 rebate page</a>.
+          </p>
 
           <h3>Does a heat pump work in BC winters?</h3>
           <p>

@@ -7,17 +7,17 @@ import { getSettings } from '@/lib/getSettings';
 import geoData from '@/lib/data/geo-service-data.json';
 
 export const metadata: Metadata = {
-  title: 'Heat Pump Abbotsford BC — 🍃 Up to $11,000 in BC Rebates (2026)',
+  title: 'Heat Pump Abbotsford BC — Cold-Climate Installs & Current Rebates',
   description:
-    'Heat pump install in Abbotsford, BC — cold-climate systems rated -25°C, BC + federal rebates stacking $1,000–$11,000+, real cost ranges $4,000 (mini-split) to $18,000 (ducted central).',
+    'Heat pump install in Abbotsford, BC — cold-climate systems rated -25°C. Up to $4,000 from BC Hydro or FortisBC when replacing electric heat. A federal rebate of $2,000 (up to $10,000 if income-eligible) was announced for 2027. Installed ranges $4,000 (mini-split) to $18,000 (ducted).',
   alternates: { canonical: 'https://www.abbotsfordhvac.ca/services/heat-pump-abbotsford' },
   other: {
     'last-modified': new Date().toISOString(),
   },
   openGraph: {
-    title: 'Heat Pump Abbotsford BC — 🍃 Up to $11,000 in BC Rebates',
+    title: 'Heat Pump Abbotsford BC — Cold-Climate Installs & Current Rebates',
     description:
-      'Cold-climate heat pump install for Fraser Valley homes — BC rebate stacking, real cost ranges, honest sizing.',
+      'Cold-climate heat pump install for Fraser Valley homes — current rebate status, real cost ranges, honest sizing.',
     images: ['https://www.abbotsfordhvac.ca/images/ductless-mini-split-abbotsford-hero.png'],
     type: 'website',
     locale: 'en_CA',
@@ -27,19 +27,19 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'How much does a heat pump cost installed in Abbotsford?',
-    a: 'Ducted central heat pump (replaces or adds to existing furnace): $8,000–$18,000 installed depending on size (2–5 ton), efficiency rating, and ductwork condition. 1-zone ductless mini-split: $4,000–$6,500. 3–4 zone ductless system: $9,000–$18,000. BC + federal rebates typically knock $1,000–$11,000+ off the total.',
+    a: 'Ducted central heat pump (replaces or adds to existing furnace): $8,000–$18,000 installed depending on size (2–5 ton), efficiency rating, and ductwork condition. 1-zone ductless mini-split: $4,000–$6,500. 3–4 zone ductless system: $9,000–$18,000. Those are before rebates. As of December 5, 2026, a utility rebate of up to $4,000 (whole-home) or $1,500 (partial) applies when you replace electric heat, not gas. A federal National Heat Pump Rebate of $2,000, or up to $10,000 for income-eligible households, was announced and is not open yet.',
   },
   {
     q: 'Do heat pumps actually work in Abbotsford\'s climate?',
     a: 'Yes — modern cold-climate heat pumps (Mitsubishi H2i, Daikin Aurora, LG Extreme, etc.) rated for -25°C or colder work well below Abbotsford\'s coldest winter temperatures. Fraser Valley rarely drops below -10°C, so any modern cold-climate heat pump handles it comfortably. Older heat pumps (pre-2015) struggled below -5°C — not a concern with current equipment.',
   },
   {
-    q: 'What rebates are available for heat pumps in BC right now (2026)?',
-    a: 'CleanBC Better Homes: up to $6,000 for qualifying central heat pump installs, more for income-qualified households. FortisBC gas-to-electric bonus: additional $1,000–$3,000 for replacing a gas furnace. Canada Greener Homes Grant (federal): up to $5,000. Interest-free Canada Greener Homes Loan: up to $40,000. Rebates stack — but eligibility rules matter. See the full BC heat pump rebate guide on the blog.',
+    q: 'What rebates are available for heat pumps in BC right now (December 2026)?',
+    a: 'Provincially funded CleanBC Better Homes rebates and the Energy Savings Program are paused as of December 1, 2026. BC Hydro and FortisBC still offer up to $4,000 for a whole-home heat pump or $1,500 for a partial system when you replace electric heat, not gas. There is no current FortisBC gas-to-electric bonus. The Canada Greener Homes Grant and Loan are closed. A federal National Heat Pump Rebate — $2,000, or up to $10,000 for income-eligible households — was announced October 8, 2026; the portal is expected in early 2027 and is not open yet. Details may change. Check Canada.ca, or see the December 2026 rebate page on this site.',
   },
   {
     q: 'Should I replace my old furnace with a heat pump or a new furnace?',
-    a: 'Depends on: (1) whether you also want cooling — heat pump gives you both, (2) your gas cost trajectory (BC is raising carbon tax annually), (3) whether rebates apply to your situation, (4) home efficiency — a leaky home cancels out heat pump gains. For most Fraser Valley homes with reasonable insulation, a cold-climate heat pump wins on 10-year cost. For older leaky homes, insulate first.',
+    a: 'Depends on: (1) whether you also want cooling — a heat pump gives you both, (2) your electricity and gas rates (the consumer carbon tax was removed in 2025, so do not assume an annual carbon-tax increase), (3) whether a current rebate applies to your fuel type, (4) home efficiency — a leaky home cancels out heat pump gains. For most Fraser Valley homes with reasonable insulation, a cold-climate heat pump wins on 10-year cost. For older leaky homes, insulate first.',
   },
   {
     q: 'Heat pump vs ductless mini-split — which for my Abbotsford home?',
@@ -51,11 +51,11 @@ const faqs = [
   },
   {
     q: 'Will a heat pump lower my heating bill?',
-    a: 'Usually yes, but depends on your current fuel. Switching from oil or propane to heat pump: dramatic savings, often 40–60% off heating cost. Switching from natural gas: modest savings (10–25%) but you also get cooling and rebate money upfront. Switching from electric baseboards: significant savings, often 50%+. Run the numbers with a local installer.',
+    a: 'Usually yes, but it depends on your current fuel. Switching from oil or propane to a heat pump: dramatic savings, often 40–60% off heating cost. Switching from natural gas: modest savings (10–25%) and you also get cooling. Switching from electric baseboards: significant savings, often 50%+, and that is the case the current utility rebate is written for. Run the numbers with a local installer.',
   },
   {
     q: 'Do you install heat pumps in Mission and outlying Fraser Valley?',
-    a: 'Yes — full Fraser Valley coverage for heat pump installs: Abbotsford, Mission, Chilliwack, Hatzic, Dewdney, Glen Valley, Silverhill. Rebate applications handled as part of install. Call to confirm for outlying addresses.',
+    a: 'Yes — full Fraser Valley coverage for heat pump installs: Abbotsford, Mission, Chilliwack, Hatzic, Dewdney, Glen Valley, Silverhill. We will tell you which rebates still apply to your fuel type. The federal National Heat Pump Rebate is applied for by the homeowner, and that portal is not open yet. Call to confirm for outlying addresses.',
   },
 ];
 
@@ -65,7 +65,7 @@ const pageSchema = [
     '@type': 'Service',
     name: 'Heat Pump Installation in Abbotsford, BC',
     description:
-      'Cold-climate heat pump installation for Abbotsford homes — ducted central and ductless mini-split, with BC + federal rebate applications handled.',
+      'Cold-climate heat pump installation for Abbotsford homes — ducted central and ductless mini-split, with current rebate status checked before you commit.',
     provider: { '@type': 'HVACBusiness', '@id': 'https://www.abbotsfordhvac.ca/#business' },
     areaServed: [
       { '@type': 'City', name: 'Abbotsford' },
@@ -78,7 +78,7 @@ const pageSchema = [
       'Ductless Mini-Split Installation',
       'Ducted Central Heat Pump',
       'Heat Pump Service',
-      'BC Rebate Application',
+      'Heat Pump Rebate Guidance',
     ],
     offers: {
       '@type': 'AggregateOffer',
@@ -114,17 +114,17 @@ export default function HeatPumpAbbotsford() {
   const benefits = [
     { icon: 'ri-temp-hot-line', title: 'Heating + Cooling in One', body: 'One system handles both winter heat and summer cooling. Simpler than furnace + AC, less to maintain, one contractor.' },
     { icon: 'ri-plant-line', title: 'Lower Carbon Footprint', body: 'Modern heat pumps produce 60–70% less CO2 than gas furnaces on BC\'s (mostly hydro) grid. Matters for future resale.' },
-    { icon: 'ri-money-euro-circle-line', title: '$1,000–$11,000+ in Rebates', body: 'BC CleanBC + FortisBC gas-to-electric bonus + Canada Greener Homes stack together. Handled at install time.' },
+    { icon: 'ri-money-euro-circle-line', title: 'Current rebates, not last year’s stack', body: 'Up to $4,000 from BC Hydro or FortisBC when you replace electric heat. A federal rebate was announced for 2027 and is not open yet. CleanBC provincial rebates are paused.' },
     { icon: 'ri-flashlight-line', title: '3–4× More Efficient Than Electric Baseboards', body: 'For every 1 kWh of electricity in, a heat pump moves 3–4 kWh of heat. Baseboards are 1:1. Massive winter bill drop.' },
     { icon: 'ri-shield-check-line', title: 'Rated for -25°C Cold', body: 'Modern cold-climate models work well below Fraser Valley\'s coldest winter. No backup heat needed for typical Abbotsford weather.' },
     { icon: 'ri-time-line', title: '15–20 Year Lifespan', body: 'Comparable to furnace + AC combined. Annual maintenance keeps efficiency and lifespan on track.' },
   ];
 
   const rebates = [
-    { name: 'CleanBC Better Homes — Heat Pump', amount: 'Up to $6,000', details: 'For qualifying ducted central or ductless heat pump installs. More for income-qualified.', link: 'https://betterhomesbc.ca/rebates/' },
-    { name: 'FortisBC Gas-to-Electric Bonus', amount: '$1,000 – $3,000 extra', details: 'Bonus for replacing a gas furnace with a heat pump (removes gas heat).', link: 'https://www.fortisbc.com/rebates' },
-    { name: 'Canada Greener Homes Grant (Federal)', amount: 'Up to $5,000', details: 'Federal grant for qualifying heat pump installs; stacks with BC rebates.', link: 'https://www.nrcan.gc.ca/energy-efficiency/homes/canada-greener-homes-initiative' },
-    { name: 'Canada Greener Homes Loan (Federal)', amount: 'Up to $40,000 interest-free', details: '10-year interest-free loan to cover the balance after rebates. Optional.', link: 'https://www.nrcan.gc.ca/energy-efficiency/homes/canada-greener-homes-initiative' },
+    { name: 'BC Hydro / FortisBC (electric) heat pump rebate', status: 'Open', amount: 'Up to $4,000 whole-home, or $1,500 partial', details: 'Only when replacing electric heat, not gas. Some postal codes may still get a BC Hydro community top-up — check eligibility with BC Hydro. The extra $1,000 community bonus ended October 31, 2026.', link: 'https://www.bchydro.com/powersmart/residential/rebates-programs/home-renovation/renovating-heating-system.html' },
+    { name: 'National Heat Pump Rebate (federal)', status: 'Coming 2027', amount: '$2,000, or up to $10,000 if income-eligible', details: 'Announced October 8, 2026. The portal is expected in early 2027 and is not open yet. Installs on or after November 1, 2026 may qualify retroactively. No energy audit; the homeowner applies. Details may change — check Canada.ca.', link: 'https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits.html' },
+    { name: 'Canada Greener Homes Affordability Program', status: 'Open', amount: 'Income-eligible households', details: 'Available in B.C. through BC Hydro or FortisBC. No dollar amount is quoted here.', link: 'https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/canada-greener-homes-affordability-program.html' },
+    { name: 'CleanBC Better Homes and Energy Savings Program', status: 'Paused', amount: 'Paused December 1, 2026', details: 'Provincially funded rebates are paused. The Canada Greener Homes Grant (document deadline December 31, 2025) and Loan (closed to new applicants in October 2025) are closed.', link: 'https://betterhomesbc.ca/' },
   ];
 
   const costs = [
@@ -132,7 +132,7 @@ export default function HeatPumpAbbotsford() {
     { label: '2–3 zone ductless system', range: '$7,000 – $12,000', note: 'Multiple indoor heads sharing one outdoor unit' },
     { label: '4+ zone ductless system', range: '$12,000 – $18,000', note: 'Whole-house ductless for larger homes without ductwork' },
     { label: 'Ducted central heat pump (2–3 ton)', range: '$8,000 – $12,000', note: 'Replaces or supplements furnace + AC in typical Abbotsford homes' },
-    { label: 'Ducted central heat pump (4–5 ton)', range: '$12,000 – $18,000', note: 'Larger homes; higher efficiency = higher upfront but bigger rebates' },
+    { label: 'Ducted central heat pump (4–5 ton)', range: '$12,000 – $18,000', note: 'Larger homes; higher efficiency costs more upfront. Check which rebate still applies.' },
     { label: 'Backup electric heat strip', range: '+$500 – $1,200', note: 'Optional; adds resilience for extreme cold snaps' },
     { label: 'Annual heat pump service', range: '$200 – $350', note: 'Filter, coil clean, refrigerant check, drain flush' },
     { label: 'Panel upgrade (if needed)', range: '+$2,000 – $4,500', note: 'Older homes with 60–100A panels may need upgrade for heat pump load' },
@@ -155,7 +155,7 @@ export default function HeatPumpAbbotsford() {
                 Heat Pump Install in <span className="text-emerald-300">Abbotsford, BC</span>
               </h1>
               <p className="text-lg sm:text-xl mb-8 text-gray-100 leading-relaxed">
-                One system for heating and cooling. Cold-climate heat pumps handle Abbotsford winters, and BC + federal rebates typically stack to <span className="text-emerald-300 font-bold">$1,000–$11,000+</span>. Real cost ranges, no-pressure sizing advice.
+                One system for heating and cooling. Cold-climate heat pumps handle Abbotsford winters. Replacing electric heat can still qualify for up to <span className="text-emerald-300 font-bold">$4,000</span> from BC Hydro or FortisBC. A federal rebate was announced and is not open yet. Real cost ranges, no-pressure sizing advice.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a href={`tel:${settings.phoneRaw}`} className="bg-white text-emerald-700 px-8 py-4 rounded-xl text-lg font-bold hover:bg-emerald-50 transition-all shadow-xl inline-flex items-center justify-center gap-2">
@@ -164,12 +164,12 @@ export default function HeatPumpAbbotsford() {
                 </a>
                 <Link href="#rebates" className="bg-white/10 backdrop-blur-md text-white border border-white/30 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-white/20 transition-all inline-flex items-center justify-center gap-2">
                   <i className="ri-gift-line"></i>
-                  See BC rebate stacking
+                  See current rebates
                 </Link>
               </div>
             </div>
             <div className="lg:col-span-2">
-              <LeadForm source="heat-pump-abbotsford-hero" compact heading="Get a heat pump quote" subheading="Includes rebate math and honest sizing advice." />
+              <LeadForm source="heat-pump-abbotsford-hero" compact heading="Get a heat pump quote" subheading="Includes current rebate status and honest sizing advice." />
             </div>
           </div>
         </div>
@@ -179,7 +179,7 @@ export default function HeatPumpAbbotsford() {
       <section className="py-8 bg-emerald-50 border-b border-emerald-100">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-gray-800 leading-relaxed">
-            <span className="font-bold">Cold-climate heat pump specialists in Abbotsford</span> — honest sizing (no oversized systems), BC rebate applications handled as part of install, and real 10-year cost math before you commit.
+            <span className="font-bold">Cold-climate heat pump specialists in Abbotsford</span> — honest sizing (no oversized systems), a check of which rebates still apply, and real 10-year cost math before you commit.
           </p>
         </div>
       </section>
@@ -214,9 +214,9 @@ export default function HeatPumpAbbotsford() {
       <section id="rebates" className="py-16 bg-emerald-50">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">BC + Federal Heat Pump Rebates (2026)</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Heat Pump Rebates (Updated December 2026)</h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              These programs stack. A typical Abbotsford heat pump install can qualify for $6,000–$11,000+ in combined rebates plus optional interest-free financing.
+              These programs do not stack to $6,000–$11,000. Provincial CleanBC funding is paused, and the Canada Greener Homes Grant and Loan are closed. Amounts below are the ones still published.
             </p>
           </div>
           <div className="space-y-4">
@@ -231,6 +231,7 @@ export default function HeatPumpAbbotsford() {
                   <div className="flex-grow">
                     <div className="flex flex-wrap items-baseline gap-3 mb-1">
                       <h3 className="font-bold text-gray-900 text-lg">{r.name}</h3>
+                      <span className="text-xs font-bold uppercase tracking-wide text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full">{r.status}</span>
                       <span className="text-emerald-700 font-bold">{r.amount}</span>
                     </div>
                     <p className="text-sm text-gray-600 leading-relaxed">{r.details}</p>
@@ -242,9 +243,12 @@ export default function HeatPumpAbbotsford() {
               </div>
             ))}
           </div>
-          <div className="mt-8 text-center">
-            <Link href="/blog/bc-heat-pump-rebates-abbotsford" className="inline-flex items-center gap-2 bg-emerald-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-emerald-700 transition-colors shadow-md">
-              Full BC heat pump rebate guide <i className="ri-arrow-right-line"></i>
+          <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+            <Link href="/rebates" className="inline-flex items-center justify-center gap-2 bg-emerald-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-emerald-700 transition-colors shadow-md">
+              Full rebate status table <i className="ri-arrow-right-line"></i>
+            </Link>
+            <Link href="/blog/bc-heat-pump-rebates-abbotsford" className="inline-flex items-center justify-center gap-2 bg-white text-emerald-700 border border-emerald-200 px-6 py-3 rounded-xl font-semibold hover:bg-emerald-100 transition-colors">
+              December 2026 rebate guide
             </Link>
           </div>
         </div>
@@ -256,7 +260,7 @@ export default function HeatPumpAbbotsford() {
           <div className="text-center mb-10">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Real Heat Pump Install Costs in Abbotsford</h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Before rebates. Subtract $6,000–$11,000 for typical rebate stacking on qualifying installs.
+              Before rebates. Only subtract a rebate that matches your current fuel — up to $4,000 when replacing electric heat. Do not subtract a paused CleanBC or closed Greener Homes amount.
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-6">
@@ -295,7 +299,7 @@ export default function HeatPumpAbbotsford() {
                 { title: 'Home efficiency', body: 'Leaky, poorly insulated homes cancel out heat pump gains. Insulate + air-seal first if the basics are missing.' },
                 { title: 'Current fuel', body: 'Oil/propane/electric baseboard: dramatic savings. Natural gas: modest savings + cooling. Run the math for your exact bill.' },
                 { title: 'Cooling need', body: 'If you also want AC, heat pump wins the versatility comparison — it\'s one system doing both jobs.' },
-                { title: 'Rebate eligibility', body: 'Existing gas furnace being replaced → maximum rebate stack. Already electric → smaller rebate but bigger operational savings.' },
+                { title: 'Rebate eligibility', body: 'Replacing electric heat can qualify for the current utility rebate. Replacing gas does not, and there is no current FortisBC gas-to-electric bonus. See the December 2026 rebate page.' },
               ].map((item, i) => (
                 <div key={i} className="flex gap-3 bg-white p-4 rounded-xl border border-emerald-100">
                   <i className="ri-check-line text-emerald-600 text-xl flex-shrink-0 mt-0.5"></i>

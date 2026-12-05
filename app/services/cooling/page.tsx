@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: 'Is a ductless mini-split worth it in Abbotsford?',
-    a: 'Often yes — especially for older homes without ductwork, basement suites, home offices, or hot upstairs rooms. Mini-splits also work as heat pumps in winter. BC Hydro rebates can offset $1,000–$3,000 on qualifying installs. Downside: higher upfront cost per zone than window units.'
+    a: 'Often yes — especially for older homes without ductwork, basement suites, home offices, or hot upstairs rooms. Mini-splits also work as heat pumps in winter. A utility rebate of up to $4,000 (whole-home) or $1,500 (partial) applies when you replace electric heat, not gas. Provincial CleanBC rebates are paused. Downside: higher upfront cost per zone than window units.'
   },
   {
     q: 'How often should I service my AC?',
@@ -199,7 +199,7 @@ export default function CoolingServices() {
               { label: 'Refrigerant recharge (if no leak)', range: '$300 – $800', note: 'R-410A cheaper than legacy R-22; leaks add cost' },
               { label: 'Central AC on existing furnace/ducts', range: '$4,500 – $8,500', note: 'Depends on tonnage, SEER2, electrical work' },
               { label: 'Ductless mini-split (single-zone)', range: '$3,500 – $6,500', note: 'Great for suites, home offices, hot rooms' },
-              { label: 'Multi-zone ductless (2–4 heads)', range: '$8,000 – $18,000', note: 'Rebate-eligible if it doubles as a heat pump' }
+              { label: 'Multi-zone ductless (2–4 heads)', range: '$8,000 – $18,000', note: 'A heat pump rebate may apply if it replaces electric heat. See the December 2026 rebate page.' }
             ].map((c, i) => (
               <div key={i} className="bg-gray-50 rounded-2xl p-6 border border-gray-100">
                 <div className="text-sm text-gray-500 mb-1">{c.label}</div>
@@ -209,7 +209,7 @@ export default function CoolingServices() {
             ))}
           </div>
           <p className="text-sm text-gray-500 italic text-center mt-6">
-            Ranges reflect typical Fraser Valley quotes in 2026. Get 2–3 comparisons for anything over $2,000. Rebate stacking can meaningfully lower heat-pump numbers.
+            Ranges reflect typical Fraser Valley quotes in 2026. Get 2–3 comparisons for anything over $2,000. Do not assume old rebate stacks still lower a heat pump price — see the December 2026 rebate page.
           </p>
         </div>
       </section>
