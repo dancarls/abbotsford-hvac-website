@@ -7,7 +7,7 @@ import { supabase } from '../../../../lib/supabase';
 import { getSettings } from '@/lib/getSettings';
 
 interface PageProps {
-    params: { location: string; service: string };
+    params: Promise<{ location: string; service: string }>;
 }
 
 export async function generateStaticParams() {
@@ -21,7 +21,7 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-    const { location: area, service: category } = params;
+    const { location: area, service: category } = await params;
 
     const areaData = geoData.areas.find((a: any) => a.slug === area);
     const serviceData = geoData.services.find((s: any) => s.slug === category);
@@ -84,7 +84,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 export default async function GeoServicePage({ params }: PageProps) {
-    const { location: area, service: category } = params;
+    const { location: area, service: category } = await params;
     const settings = getSettings();
 
     const areaData = geoData.areas.find((a: any) => a.slug === area);

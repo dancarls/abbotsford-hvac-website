@@ -51,7 +51,7 @@ export function verifySessionToken(token: string | undefined): boolean {
     }
 }
 
-export function isAuthenticatedRequest(): boolean {
-    const token = cookies().get(ADMIN_COOKIE)?.value;
+export async function isAuthenticatedRequest(): Promise<boolean> {
+    const token = (await cookies()).get(ADMIN_COOKIE)?.value;
     return verifySessionToken(token);
 }
