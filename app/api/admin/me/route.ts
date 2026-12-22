@@ -4,5 +4,5 @@ import { isAuthenticatedRequest } from '../../../../lib/adminAuth';
 export const runtime = 'nodejs';
 
 export async function GET() {
-    return NextResponse.json({ authenticated: isAuthenticatedRequest() });
+    return NextResponse.json({ authenticated: await isAuthenticatedRequest() });
 }

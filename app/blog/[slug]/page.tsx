@@ -19,8 +19,9 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [];
 
-export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
-  const post = blogPosts.find(p => p.slug === params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const post = blogPosts.find(p => p.slug === slug);
   if (!post) {
     return {
       title: 'Post Not Found | Abbotsford HVAC Blog'
@@ -38,10 +39,11 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   };
 }
 
-export default function BlogPostPage({ params }: { params: { slug: string } }) {
+export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
   const settings = getSettings();
-  const currentPost = blogPosts.find(post => post.slug === params.slug);
-  const relatedPosts = blogPosts.filter(post => post.slug !== params.slug).slice(0, 3);
+  const currentPost = blogPosts.find(post => post.slug === slug);
+  const relatedPosts = blogPosts.filter(post => post.slug !== slug).slice(0, 3);
 
   if (!currentPost) {
     return (
