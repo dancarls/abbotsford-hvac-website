@@ -24,7 +24,7 @@ export default function Disclaimer() {
                     <section>
                         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Quote Accuracy</h2>
                         <p>
-                            Quotes provided via our website or over the phone are "ballpark" estimates based on standard industry data and your descriptions. They are not binding contracts. Final pricing is only determined after a physical inspection by a licensed Abbotsford HVAC technician.
+                            Quotes provided via our website or over the phone are &quot;ballpark&quot; estimates based on standard industry data and your descriptions. They are not binding contracts. Final pricing is only determined after a physical inspection by a licensed Abbotsford HVAC technician.
                         </p>
                     </section>
 

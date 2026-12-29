@@ -65,7 +65,7 @@ export default function ContactPage() {
           <div className="text-center text-white max-w-4xl px-4">
             <h1 className="text-5xl font-bold mb-6">Contact Us</h1>
             <p className="text-xl leading-relaxed">
-              Ready to improve your home's comfort? Get in touch with Abbotsford's HVAC experts today
+              Ready to improve your home&apos;s comfort? Get in touch with Abbotsford&apos;s HVAC experts today
             </p>
           </div>
         </div>

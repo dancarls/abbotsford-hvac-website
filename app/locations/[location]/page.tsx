@@ -9,7 +9,7 @@ import { supabase } from '../../../lib/supabase';
 import { getSettings } from '../../../lib/getSettings';
 
 interface PageProps {
-    params: { location: string };
+    params: Promise<{ location: string }>;
 }
 
 export async function generateStaticParams() {
@@ -17,7 +17,7 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-    const area = params.location;
+    const { location: area } = await params;
     const areaData = geoData.areas.find((a: any) => a.slug === area);
 
     let content: any = null;
@@ -53,7 +53,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function ServiceAreaPage({ params }: PageProps) {
     const settings = getSettings();
-    const area = params.location;
+    const { location: area } = await params;
     const areaData = geoData.areas.find((a: any) => a.slug === area);
 
     let content: any = null;
@@ -79,7 +79,7 @@ export default async function ServiceAreaPage({ params }: PageProps) {
                 <Header />
                 <div className="py-24 text-center">
                     <h1 className="text-4xl font-bold mb-4">Area Not Found</h1>
-                    <p className="text-gray-600 mb-8">Sorry, we don't currently list {area} as a primary service area.</p>
+                    <p className="text-gray-600 mb-8">Sorry, we don&apos;t currently list {area} as a primary service area.</p>
                     <Link href="/" className="text-blue-600 font-semibold hover:underline">Return to Homepage</Link>
                 </div>
                 <Footer />

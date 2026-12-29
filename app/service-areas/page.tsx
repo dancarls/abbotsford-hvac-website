@@ -93,8 +93,8 @@ export default function ServiceAreasPage() {
           </div>
 
           <div className="bg-blue-600 rounded-2xl p-8 text-white text-center">
-            <h3 className="text-2xl font-bold mb-3">Don't See Your Area?</h3>
-            <p className="text-blue-100 mb-6 max-w-xl mx-auto">We may still be able to help. Contact us and we'll let you know if we can dispatch a technician to your location.</p>
+            <h3 className="text-2xl font-bold mb-3">Don&apos;t See Your Area?</h3>
+            <p className="text-blue-100 mb-6 max-w-xl mx-auto">We may still be able to help. Contact us and we&apos;ll let you know if we can dispatch a technician to your location.</p>
             <Link
               href="/contact"
               className="inline-block bg-white text-blue-600 font-bold px-8 py-3 rounded-xl hover:bg-blue-50 transition-colors"

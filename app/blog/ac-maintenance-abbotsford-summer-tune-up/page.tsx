@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import Header from '../../../components/feature/Header';
 import Footer from '../../../components/feature/Footer';
 import { getSettings } from '../../../lib/getSettings';
@@ -969,14 +970,14 @@ export default function ACMaintenancePage() {
                 <div className="inline-cta__text">
                   <strong>AC not cooling properly despite recent maintenance?</strong> Run through our 7 quick checks before calling a tech — it could save you a service call.
                 </div>
-                <a href="/blog/ac-not-cooling-abbotsford-repair" className="btn-sm">AC Not Cooling? →</a>
+                <Link href="/blog/ac-not-cooling-abbotsford-repair" className="btn-sm">AC Not Cooling? →</Link>
               </div>
 
               <div className="inline-cta" style={{ marginTop: '16px' }}>
                 <div className="inline-cta__text">
                   <strong>Have a hot room, suite, or addition your central AC never reaches?</strong> A ductless mini-split may be a better fit than extending ductwork.
                 </div>
-                <a href="/blog/ductless-mini-split-cooling-abbotsford" className="btn-sm">Mini-Split Guide →</a>
+                <Link href="/blog/ductless-mini-split-cooling-abbotsford" className="btn-sm">Mini-Split Guide →</Link>
               </div>
 
               {/* Main CTA */}

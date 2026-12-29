@@ -4,6 +4,8 @@ import path from 'path';
 import { isAuthenticatedRequest } from '../../../lib/adminAuth';
 
 export const runtime = 'nodejs';
+// Next 14 already treated this GET handler as dynamic because it reads cookies().
+export const dynamic = 'force-dynamic';
 
 const settingsFilePath = path.join(process.cwd(), 'lib/data/settings.json');
 const PUBLIC_KEYS = ['phoneNumber', 'phoneRaw', 'businessName', 'primaryCity', 'baseUrl', 'email', 'address', 'showTeamSection'];
@@ -18,7 +20,7 @@ function readSettings(): Record<string, any> {
 export async function GET() {
     try {
         const data = readSettings();
-        if (isAuthenticatedRequest()) {
+        if (await isAuthenticatedRequest()) {
             return NextResponse.json(data);
         }
         // Public callers get non-sensitive keys only (no raw script blobs, etc.)
@@ -32,7 +34,7 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
-    if (!isAuthenticatedRequest()) {
+    if (!(await isAuthenticatedRequest())) {
         return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
     }
     try {

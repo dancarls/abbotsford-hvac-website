@@ -291,7 +291,7 @@ export default function CommercialServices() {
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold mb-2">Fast Response Times</h3>
-                    <p className="text-gray-600">We understand heating emergencies can't wait. Our team provides same-day service and 24/7 emergency repairs throughout Abbotsford.</p>
+                    <p className="text-gray-600">We understand heating emergencies can&apos;t wait. Our team provides same-day service and 24/7 emergency repairs throughout Abbotsford.</p>
                   </div>
                 </div>
                 <div className="flex items-start">
@@ -323,18 +323,18 @@ export default function CommercialServices() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">Commercial HVAC for Abbotsford Businesses</h2>
-            <p className="text-xl text-blue-200 max-w-3xl mx-auto">Abbotsford's industrial parks, retail corridors, and agricultural processing facilities each have unique HVAC demands. We design and maintain systems that keep your business running.</p>
+            <p className="text-xl text-blue-200 max-w-3xl mx-auto">Abbotsford&apos;s industrial parks, retail corridors, and agricultural processing facilities each have unique HVAC demands. We design and maintain systems that keep your business running.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-blue-800 rounded-xl p-6">
               <i className="ri-building-line text-3xl text-blue-300 mb-4 block"></i>
               <h3 className="text-xl font-bold mb-3">Retail & Office Spaces</h3>
-              <p className="text-blue-200">Consistent temperature and air quality keeps staff productive and customers comfortable. We design zoned commercial HVAC systems for Abbotsford's commercial strip — from small boutiques to multi-tenant office buildings.</p>
+              <p className="text-blue-200">Consistent temperature and air quality keeps staff productive and customers comfortable. We design zoned commercial HVAC systems for Abbotsford&apos;s commercial strip — from small boutiques to multi-tenant office buildings.</p>
             </div>
             <div className="bg-blue-800 rounded-xl p-6">
               <i className="ri-store-line text-3xl text-blue-300 mb-4 block"></i>
               <h3 className="text-xl font-bold mb-3">Food & Agricultural Facilities</h3>
-              <p className="text-blue-200">Abbotsford's food processing and cold storage operations require specialized refrigeration and ventilation. We service commercial refrigeration units, walk-in coolers, and industrial ventilation systems throughout the Fraser Valley.</p>
+              <p className="text-blue-200">Abbotsford&apos;s food processing and cold storage operations require specialized refrigeration and ventilation. We service commercial refrigeration units, walk-in coolers, and industrial ventilation systems throughout the Fraser Valley.</p>
             </div>
             <div className="bg-blue-800 rounded-xl p-6">
               <i className="ri-time-line text-3xl text-blue-300 mb-4 block"></i>
@@ -454,10 +454,10 @@ export default function CommercialServices() {
             </div>
           </div>
           <h2 className="text-4xl font-bold text-white mb-4">
-            No Heat? We're Here to Help!
+            No Heat? We&apos;re Here to Help!
           </h2>
           <p className="text-xl text-red-100 mb-8">
-            Don't let a broken heating system leave you in the cold. Our emergency heating repair team is available 24/7 throughout Abbotsford.
+            Don&apos;t let a broken heating system leave you in the cold. Our emergency heating repair team is available 24/7 throughout Abbotsford.
           </p>
           <a href={`tel:${settings.phoneNumber}`} className="bg-white text-red-600 px-10 py-5 rounded-xl text-xl font-bold hover:bg-gray-100 transition-all shadow-xl hover:scale-105 active:scale-95 whitespace-nowrap cursor-pointer flex items-center justify-center gap-2 mx-auto">
             <i className="ri-phone-fill"></i>

@@ -430,8 +430,8 @@ export default function MaintenanceServices() {
       <section className="py-16 bg-blue-900 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold mb-4">What Abbotsford's Climate Does to Your HVAC</h2>
-            <p className="text-xl text-blue-200 max-w-3xl mx-auto">Fraser Valley's wet, pollen-heavy environment is uniquely hard on HVAC equipment. Here's what our technicians look for on every Abbotsford maintenance call.</p>
+            <h2 className="text-4xl font-bold mb-4">What Abbotsford&apos;s Climate Does to Your HVAC</h2>
+            <p className="text-xl text-blue-200 max-w-3xl mx-auto">Fraser Valley&apos;s wet, pollen-heavy environment is uniquely hard on HVAC equipment. Here&apos;s what our technicians look for on every Abbotsford maintenance call.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-blue-800 rounded-xl p-6">
@@ -442,12 +442,12 @@ export default function MaintenanceServices() {
             <div className="bg-blue-800 rounded-xl p-6">
               <i className="ri-sun-line text-3xl text-yellow-400 mb-4 block"></i>
               <h3 className="text-xl font-bold mb-3">Spring AC Tune-Up</h3>
-              <p className="text-blue-200">April is the right time to service your AC before summer demand peaks. We clean condenser coils, check refrigerant levels, test capacitors, and inspect for damage from winter storms — so you're ready before the first heat wave hits.</p>
+              <p className="text-blue-200">April is the right time to service your AC before summer demand peaks. We clean condenser coils, check refrigerant levels, test capacitors, and inspect for damage from winter storms — so you&apos;re ready before the first heat wave hits.</p>
             </div>
             <div className="bg-blue-800 rounded-xl p-6">
               <i className="ri-filter-line text-3xl text-blue-300 mb-4 block"></i>
               <h3 className="text-xl font-bold mb-3">Filter Schedules for Fraser Valley</h3>
-              <p className="text-blue-200">Abbotsford's agricultural pollen and wildfire smoke clog filters faster than most cities. We recommend checking filters monthly and replacing every 4-6 weeks during high-pollen spring and smoky late summers.</p>
+              <p className="text-blue-200">Abbotsford&apos;s agricultural pollen and wildfire smoke clog filters faster than most cities. We recommend checking filters monthly and replacing every 4-6 weeks during high-pollen spring and smoky late summers.</p>
             </div>
           </div>
         </div>
@@ -565,7 +565,7 @@ export default function MaintenanceServices() {
             Keep Your HVAC Running Smoothly
           </h2>
           <p className="text-xl text-green-100 mb-8">
-            Don't wait for a breakdown. Schedule regular maintenance to ensure reliable comfort and energy efficiency.
+            Don&apos;t wait for a breakdown. Schedule regular maintenance to ensure reliable comfort and energy efficiency.
           </p>
           <a href={`tel:${settings.phoneNumber}`} className="bg-white text-green-600 px-10 py-5 rounded-xl text-xl font-bold hover:bg-gray-100 transition-all shadow-xl hover:scale-105 active:scale-95 whitespace-nowrap cursor-pointer flex items-center justify-center gap-2 mx-auto">
             <i className="ri-phone-fill"></i>

@@ -7,7 +7,7 @@ import { supabase } from '../../../../lib/supabase';
 import { getSettings } from '@/lib/getSettings';
 
 interface PageProps {
-    params: { location: string; service: string };
+    params: Promise<{ location: string; service: string }>;
 }
 
 export async function generateStaticParams() {
@@ -21,7 +21,7 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-    const { location: area, service: category } = params;
+    const { location: area, service: category } = await params;
 
     const areaData = geoData.areas.find((a: any) => a.slug === area);
     const serviceData = geoData.services.find((s: any) => s.slug === category);
@@ -84,7 +84,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 export default async function GeoServicePage({ params }: PageProps) {
-    const { location: area, service: category } = params;
+    const { location: area, service: category } = await params;
     const settings = getSettings();
 
     const areaData = geoData.areas.find((a: any) => a.slug === area);
@@ -96,7 +96,7 @@ export default async function GeoServicePage({ params }: PageProps) {
                 <Header />
                 <div className="py-24 text-center">
                     <h1 className="text-4xl font-bold mb-4">Service or Area Not Listed</h1>
-                    <p className="text-gray-600 mb-8">We couldn't find the specific combination of {category} and {area} you're looking for.</p>
+                    <p className="text-gray-600 mb-8">We couldn&apos;t find the specific combination of {category} and {area} you&apos;re looking for.</p>
                     <Link href="/" className="text-blue-600 font-semibold hover:underline">Return to Homepage</Link>
                 </div>
                 <Footer />
@@ -229,7 +229,7 @@ export default async function GeoServicePage({ params }: PageProps) {
                                         {content.main_content || `Are you looking for professional ${serviceData.name.toLowerCase()} services in ${areaData.name}? Our team of certified technicians is dedicated to providing top-quality solutions tailored to the unique climate and residential needs of the ${areaData.name} community. From routine maintenance to complex installations, we ensure your home or business stays comfortable year-round.`}
                                     </p>
                                     <p className="mb-8 leading-relaxed text-lg">
-                                        We understand that ${serviceData.name.toLowerCase()} issues can be stressful and disruptive. That's why we prioritize efficiency, transparency, and high-quality workmanship in every project we undertake in ${areaData.name}. Our local expertise allows us to recommend the most effective systems and parts for the specific environmental conditions found near landmarks like ${areaData.landmark}.
+                                        We understand that ${serviceData.name.toLowerCase()} issues can be stressful and disruptive. That&apos;s why we prioritize efficiency, transparency, and high-quality workmanship in every project we undertake in ${areaData.name}. Our local expertise allows us to recommend the most effective systems and parts for the specific environmental conditions found near landmarks like ${areaData.landmark}.
                                     </p>
                                 </div>
                             </div>
@@ -237,7 +237,7 @@ export default async function GeoServicePage({ params }: PageProps) {
                             <div className="bg-gray-50 rounded-3xl p-8 lg:p-12 border border-gray-100">
                                 <h3 className="text-3xl font-bold text-gray-900 mb-6">Expert {serviceData.name} Service Standards</h3>
                                 <p className="text-gray-600 text-lg mb-6">
-                                    When you choose us for your {serviceData.name.toLowerCase()} needs in {areaData.name}, you're partnering with a team that values your comfort and safety above all else. Our standards include:
+                                    When you choose us for your {serviceData.name.toLowerCase()} needs in {areaData.name}, you&apos;re partnering with a team that values your comfort and safety above all else. Our standards include:
                                 </p>
                                 <ul className="grid md:grid-cols-2 gap-4">
                                     {[

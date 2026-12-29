@@ -293,7 +293,7 @@ export default function AirQualityServices() {
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold mb-2">Fast Response Times</h3>
-                    <p className="text-gray-600">We understand heating emergencies can't wait. Our team provides same-day service and 24/7 emergency repairs throughout Abbotsford.</p>
+                    <p className="text-gray-600">We understand heating emergencies can&apos;t wait. Our team provides same-day service and 24/7 emergency repairs throughout Abbotsford.</p>
                   </div>
                 </div>
                 <div className="flex items-start">
@@ -325,13 +325,13 @@ export default function AirQualityServices() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">Why Indoor Air Quality Is Critical in Abbotsford</h2>
-            <p className="text-xl text-blue-200 max-w-3xl mx-auto">The Fraser Valley's unique geography — agricultural land, mountain air corridors, and wildfire smoke — creates indoor air quality challenges unlike anywhere else in BC.</p>
+            <p className="text-xl text-blue-200 max-w-3xl mx-auto">The Fraser Valley&apos;s unique geography — agricultural land, mountain air corridors, and wildfire smoke — creates indoor air quality challenges unlike anywhere else in BC.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-blue-800 rounded-xl p-6">
               <i className="ri-flower-line text-3xl text-yellow-400 mb-4 block"></i>
               <h3 className="text-xl font-bold mb-3">Agricultural Pollen</h3>
-              <p className="text-blue-200">Abbotsford's berry farms, orchards, and hay fields produce some of BC's highest seasonal pollen counts. HEPA filtration captures 99.97% of particles ≥0.3 microns — including pollen, mould spores, and dust mites.</p>
+              <p className="text-blue-200">Abbotsford&apos;s berry farms, orchards, and hay fields produce some of BC&apos;s highest seasonal pollen counts. HEPA filtration captures 99.97% of particles ≥0.3 microns — including pollen, mould spores, and dust mites.</p>
             </div>
             <div className="bg-blue-800 rounded-xl p-6">
               <i className="ri-fire-line text-3xl text-orange-400 mb-4 block"></i>
@@ -456,10 +456,10 @@ export default function AirQualityServices() {
             </div>
           </div>
           <h2 className="text-4xl font-bold text-white mb-4">
-            No Heat? We're Here to Help!
+            No Heat? We&apos;re Here to Help!
           </h2>
           <p className="text-xl text-red-100 mb-8">
-            Don't let a broken heating system leave you in the cold. Our emergency heating repair team is available 24/7 throughout Abbotsford.
+            Don&apos;t let a broken heating system leave you in the cold. Our emergency heating repair team is available 24/7 throughout Abbotsford.
           </p>
           <a href={`tel:${settings.phoneNumber}`} className="bg-white text-red-600 px-10 py-5 rounded-xl text-xl font-bold hover:bg-gray-100 transition-all shadow-xl hover:scale-105 active:scale-95 whitespace-nowrap cursor-pointer flex items-center justify-center gap-2 mx-auto">
             <i className="ri-phone-fill"></i>

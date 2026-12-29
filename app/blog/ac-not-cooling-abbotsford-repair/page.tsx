@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import Header from '../../../components/feature/Header';
 import Footer from '../../../components/feature/Footer';
 import { getSettings } from '../../../lib/getSettings';
@@ -964,7 +965,7 @@ export default function ACNotCoolingPage() {
                 <div className="inline-cta__text">
                   <strong>No ductwork in a suite or addition?</strong> A ductless mini-split may solve your cooling problem more cost-effectively than extending your existing system.
                 </div>
-                <a href="/blog/ductless-mini-split-cooling-abbotsford" className="btn-sm">Mini-Split Guide →</a>
+                <Link href="/blog/ductless-mini-split-cooling-abbotsford" className="btn-sm">Mini-Split Guide →</Link>
               </div>
 
               <div className="cta-box">
@@ -973,7 +974,7 @@ export default function ACNotCoolingPage() {
                 <p>Book a same-day service visit online or call us directly. We serve all of Abbotsford, Mission, Chilliwack, and the Fraser Valley — with honest diagnosis and upfront pricing before we start any work.</p>
                 <div className="cta-btns">
                   <a href="/contact" className="btn-lg btn-lg--primary">Book a Repair Visit →</a>
-                  <a href="/blog/ac-maintenance-abbotsford-summer-tune-up" className="btn-lg btn-lg--ghost">Prevent This Next Year →</a>
+                  <Link href="/blog/ac-maintenance-abbotsford-summer-tune-up" className="btn-lg btn-lg--ghost">Prevent This Next Year →</Link>
                 </div>
               </div>
 
