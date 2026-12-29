@@ -1,6 +1,10 @@
 # Netlify UI currently publishes `out`, which this Next.js app does not emit.
-# Override that so deploy checks can use the Next.js runtime instead of failing
-# after a successful `next build`. Production traffic is served by Vercel.
+# Publish `.next` and enable the Next.js runtime so deploy previews serve the
+# App Router instead of a static dump of build artifacts. Production traffic
+# is served by Vercel.
 [build]
   command = "npm run build"
   publish = ".next"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
