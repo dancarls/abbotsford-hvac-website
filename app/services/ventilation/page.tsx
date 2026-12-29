@@ -317,13 +317,13 @@ export default function VentilationServices() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">Why Ventilation Matters in the Fraser Valley</h2>
-            <p className="text-xl text-blue-200 max-w-3xl mx-auto">Abbotsford averages 1,500mm of rain per year — one of BC's wettest cities. Without proper ventilation, that moisture invades your home, creating mould, rot, and poor air quality.</p>
+            <p className="text-xl text-blue-200 max-w-3xl mx-auto">Abbotsford averages 1,500mm of rain per year — one of BC&apos;s wettest cities. Without proper ventilation, that moisture invades your home, creating mould, rot, and poor air quality.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-blue-800 rounded-xl p-6">
               <i className="ri-drop-line text-3xl text-blue-300 mb-4 block"></i>
               <h3 className="text-xl font-bold mb-3">Moisture & Mould Control</h3>
-              <p className="text-blue-200">Abbotsford's rainfall and humidity create perfect conditions for mould in attics, crawlspaces, and walls. HRV systems continuously exhaust damp air and bring in fresh air — preventing mould before it starts.</p>
+              <p className="text-blue-200">Abbotsford&apos;s rainfall and humidity create perfect conditions for mould in attics, crawlspaces, and walls. HRV systems continuously exhaust damp air and bring in fresh air — preventing mould before it starts.</p>
             </div>
             <div className="bg-blue-800 rounded-xl p-6">
               <i className="ri-wind-line text-3xl text-blue-300 mb-4 block"></i>
@@ -396,7 +396,7 @@ export default function VentilationServices() {
           <div className="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
             <i className="ri-robot-2-line text-2xl text-white"></i>
           </div>
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Improve Your Home's Air Circulation</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">Improve Your Home&apos;s Air Circulation</h2>
           <p className="text-xl text-gray-600 mb-8">
             Call us now or use our AI chat assistant — available 24/7 for ventilation questions, duct cleaning estimates, and ERV/HRV consultations. No forms, no waiting.
           </p>

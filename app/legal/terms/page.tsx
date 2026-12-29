@@ -10,7 +10,7 @@ export default function TermsOfService() {
                     <section>
                         <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">1. Acceptance of Terms</h2>
                         <p>
-                            By accessing and using the services provided by Abbotsford HVAC ("we," "us," or "our") via this website, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.
+                            By accessing and using the services provided by Abbotsford HVAC (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) via this website, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.
                         </p>
                     </section>
 

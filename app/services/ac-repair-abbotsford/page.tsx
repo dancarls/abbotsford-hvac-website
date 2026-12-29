@@ -208,7 +208,7 @@ export default function ACRepairAbbotsford() {
           <div className="text-center mb-10">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">What AC Repair Actually Costs in Abbotsford</h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Real ranges from Fraser Valley quotes — not "starting from" marketing pricing.
+              Real ranges from Fraser Valley quotes — not &quot;starting from&quot; marketing pricing.
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-6">

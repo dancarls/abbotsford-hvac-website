@@ -230,7 +230,7 @@ export default function ProjectServiceForm({ serviceId, serviceName, formEndpoin
                             className="w-48 px-4 py-4 border-2 border-blue-200 rounded-xl focus:ring-4 focus:ring-blue-100 focus:border-blue-500 text-center text-3xl tracking-widest font-mono mx-auto block mb-4"
                         />
                         <p className="text-sm text-gray-500">
-                            We've sent a code to <span className="font-semibold text-gray-700">{formData.email}</span>
+                            We&apos;ve sent a code to <span className="font-semibold text-gray-700">{formData.email}</span>
                         </p>
                     </div>
                 )}

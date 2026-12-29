@@ -51,7 +51,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <Header />
         <div className="max-w-4xl mx-auto px-4 py-16 text-center">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">Post Not Found</h1>
-          <p className="text-gray-600 mb-8">The blog post you're looking for doesn't exist.</p>
+          <p className="text-gray-600 mb-8">The blog post you&apos;re looking for doesn&apos;t exist.</p>
           <Link
             href="/blog"
             className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors cursor-pointer inline-block"
@@ -173,7 +173,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             Need Professional HVAC Service?
           </h3>
           <p className="text-gray-700 mb-6">
-            Don't wait for HVAC problems to escalate. Contact Abbotsford HVAC for expert service, maintenance, and repairs throughout the Fraser Valley.
+            Don&apos;t wait for HVAC problems to escalate. Contact Abbotsford HVAC for expert service, maintenance, and repairs throughout the Fraser Valley.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a

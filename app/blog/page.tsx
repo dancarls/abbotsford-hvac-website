@@ -152,7 +152,7 @@ export default function BlogPage() {
             HVAC Tips & Insights Blog
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Expert advice, maintenance tips, and industry insights to help you make informed decisions about your home's heating, cooling, and air quality systems.
+            Expert advice, maintenance tips, and industry insights to help you make informed decisions about your home&apos;s heating, cooling, and air quality systems.
           </p>
         </div>
       </section>

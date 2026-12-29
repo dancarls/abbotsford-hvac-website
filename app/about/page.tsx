@@ -62,13 +62,13 @@ export default function AboutPage() {
               <h2 className="text-4xl font-bold text-gray-900 mb-6">Our Story</h2>
               <div className="space-y-4 text-gray-600 leading-relaxed">
                 <p>
-                  Founded in 2009, Abbotsford HVAC began as a family-owned business with a simple mission: to provide reliable, professional heating and cooling services to our local community. What started as a small operation has grown into the Fraser Valley's most trusted HVAC company.
+                  Founded in 2009, Abbotsford HVAC began as a family-owned business with a simple mission: to provide reliable, professional heating and cooling services to our local community. What started as a small operation has grown into the Fraser Valley&apos;s most trusted HVAC company.
                 </p>
                 <p>
-                  Over the years, we've installed thousands of heating and cooling systems, performed countless repairs, and helped families stay comfortable year-round. Our commitment to quality workmanship, honest pricing, and exceptional customer service has earned us a reputation as Abbotsford's premier HVAC contractor.
+                  Over the years, we&apos;ve installed thousands of heating and cooling systems, performed countless repairs, and helped families stay comfortable year-round. Our commitment to quality workmanship, honest pricing, and exceptional customer service has earned us a reputation as Abbotsford&apos;s premier HVAC contractor.
                 </p>
                 <p>
-                  Today, we're proud to serve not just Abbotsford, but the entire Fraser Valley region, bringing the same dedication and expertise that built our reputation to every job we undertake.
+                  Today, we&apos;re proud to serve not just Abbotsford, but the entire Fraser Valley region, bringing the same dedication and expertise that built our reputation to every job we undertake.
                 </p>
               </div>
             </div>
@@ -150,7 +150,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-xl font-semibold mb-4">Community Focused</h3>
               <p className="text-gray-600">
-                As a local business, we're committed to supporting our community and building lasting relationships.
+                As a local business, we&apos;re committed to supporting our community and building lasting relationships.
               </p>
             </div>
           </div>

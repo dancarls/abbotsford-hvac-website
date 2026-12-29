@@ -99,6 +99,7 @@ export async function POST(req: NextRequest) {
 
       const resendRes = await fetch(RESEND_ENDPOINT, {
         method: 'POST',
+        cache: 'no-store',
         headers: {
           Authorization: `Bearer ${resendKey}`,
           'content-type': 'application/json',
@@ -126,6 +127,7 @@ export async function POST(req: NextRequest) {
     try {
       await fetch(webhookUrl, {
         method: 'POST',
+        cache: 'no-store',
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ receivedAt, source, pageUrl, name, phone, message, submittedFrom }),
       });
